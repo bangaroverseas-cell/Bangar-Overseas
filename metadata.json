@@ -1,0 +1,8 @@
+{
+  "name": "Bangar Overseas",
+  "description": "Premium Agricultural Products Exporter From India to Global Markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
